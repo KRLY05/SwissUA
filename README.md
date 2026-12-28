@@ -559,6 +559,8 @@ https://www.green.ch/en/ukraine-internet
 
 [ua.babbel.com](https://ua.babbel.com/) Безкоштовні онлайн курси з німецької, польської та англійської 
 
+[Gramwhy](https://gramwhy.xyz/): безкоштовний тренажер німецької граматики з поясненнями українською, від A1 до B1, без реєстрації.
+
 Безкоштовні курси французької мови для українців. Для запису необхідно надіслати заявку на francais.gymnase.ukraine@gmail.com або або заповнити [онлайн форму](https://forms.gle/udN6qLeQVMkWzpgZA).
 Адреса: 1260 Nyon, Rte de Divonne 8b (Gymnase de Nyon).
 Є можливість приходити з дітьми, по них подбають під час лекції. 
